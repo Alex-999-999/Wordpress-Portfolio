@@ -4,7 +4,7 @@ import noiseTexture from "@/assets/noise-tex.webp";
 import wordpressLogo from "@/assets/Wordpress Logo/Wordpress Logo.png";
 import { MenuOverlay } from "@/components/MenuOverlay";
 import { WorkCornerMarks } from "@/components/WorkCornerMarks";
-import { WORK_SERVICES, DESKTOP_PREVIEW_ASPECT } from "@/lib/workServices";
+import { WORK_SERVICES } from "@/lib/workServices";
 
 const MENU_FONT = "'Bebas Neue', sans-serif";
 const BODY_FONT = "'Inter', system-ui, sans-serif";
@@ -91,20 +91,14 @@ export default function Work() {
                       src={service.image}
                       alt={service.title}
                       draggable={false}
-                      className="w-full object-cover object-top"
-                      style={{
-                        aspectRatio:
-                          service.imageAspect ?? DESKTOP_PREVIEW_ASPECT,
-                      }}
+                      className="h-auto w-full object-cover object-top"
+                      style={{ aspectRatio: "4 / 3" }}
                     />
                   </Link>
                 ) : (
                   <div
                     className="mb-6 w-full bg-white/10"
-                    style={{
-                      aspectRatio:
-                        service.imageAspect ?? DESKTOP_PREVIEW_ASPECT,
-                    }}
+                    style={{ aspectRatio: "4 / 3" }}
                   />
                 )}
 
